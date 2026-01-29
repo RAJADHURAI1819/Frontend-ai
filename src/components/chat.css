@@ -1,0 +1,117 @@
+/* chat.css */
+
+.chat-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #0b0b0b; /* CLEAN background */
+  position: relative;
+}
+
+/* Header */
+.chat-header {
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  background: rgba(0, 0, 0, 0.6);
+  border-bottom: 1px solid #1f1f1f;
+  flex-shrink: 0;
+}
+
+.chat-header h2 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #e5e5e5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Welcome screen */
+.welcome-screen {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.welcome-screen h1 {
+  font-size: 3.4rem;
+  font-weight: 700;
+  margin: 0 0 16px;
+  color: #ffffff;
+}
+
+.welcome-screen p {
+  font-size: 1.5rem;
+  color: #aaaaaa;
+  margin: 0 0 48px;
+}
+.input-container {
+  width: 100%;
+  max-width: 860px;
+  margin-top: 16px;
+}
+
+/* ===== DOWNLOAD BUTTON (SINGLE SOURCE OF TRUTH) ===== */
+
+.download-btn {
+  background: #1c1c1c;
+  border: 1px solid #2a2a2a;
+  border-radius: 12px;
+
+  padding: 10px 14px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.1s ease;
+}
+
+.download-btn:hover:not(:disabled) {
+  background: #2a2a2a;
+  border-color: #3a3a3a;
+}
+
+.download-btn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.download-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ===== INNER LAYOUT ONLY (NO BUTTON STYLES HERE) ===== */
+
+.download-btn-arrange {
+  display: flex;
+  flex-direction: row; /* icon on top */
+  align-items: center;
+  gap: 6px;
+}
+
+/* Icon */
+.download-icon {
+  font-size: 18px;
+  color: #d1d5db;
+}
+
+/* Text */
+.download-text {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: #d1d5db;
+}

@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  background: #0b0b0b;
+  color: white;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont;
+}
+
+.app-layout {
+  display: flex;
+  height: 100vh;
+}
+/* ===== SCROLLBAR (INVISIBLE UNTIL HOVER) ===== */
+
+/* Width */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Thumb (hidden by default) */
+::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0); /* invisible */
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+/* Show thumb on hover */
+*:hover::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* On active drag */
+::-webkit-scrollbar-thumb:active {
+  background-color: rgba(255, 255, 255, 0.4);
+}
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.25) transparent;
+}

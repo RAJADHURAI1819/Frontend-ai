@@ -1,0 +1,22 @@
+.mpr-header {
+  height: 56px;
+  /* background: #000; */
+  /* border-bottom: 1px solid #222; */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 20px;
+}
+
+.mpr-logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+}
+
+.mpr-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+}
